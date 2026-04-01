@@ -1,0 +1,84 @@
+body{
+    font-family: arial;
+    margin: 20px;
+    background-color: rgb(219, 233, 246);
+}
+nav{
+    background-color: black;
+    padding: 10px;
+    text-align: center;
+}
+nav a{
+    color: white;
+    margin: 15px;
+    font-size: 20px;
+    text-decoration: none;
+}
+header{
+    background-color: blanchedalmond;
+    text-align: center;
+    padding: 10px;
+}
+footer{
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 1px;
+}
+.container{
+    display: flex;
+    margin: 20px;
+    text-align: center;
+    justify-content: space-around;
+    gap: 30px;
+}
+.card{
+    background-color: rgb(220, 220, 230);
+    border: 1px solid black;
+    padding: 20px;
+    width: 20%;
+    text-align: center;
+}
+.grid{
+    display: grid;
+    grid-template-columns: auto auto auto;
+    margin: 20px;
+    gap: 10px;
+}
+.grid div{
+    background-color: aqua;
+    padding: 20px;
+    text-align: center;
+}
+.aboutinfo{
+    text-align: center;
+    padding: 10px;
+}
+.form{
+    text-align: center;
+    border: 1px solid black;
+    padding: 10px;
+    font-size: 20px;
+    background-color: rgb(168, 191, 185);
+    margin: 10px;
+}
+@media(max-width:600px){
+    .container{
+        flex-direction: column;
+    }
+    .card{
+        width: 90%;
+
+    }
+    .grid{
+        grid-template-columns: auto;
+    }
+    nav{
+        flex-direction: column;
+    }
+    nav a{
+        flex-direction: column;
+        margin: 5px;
+        font-size: 10px;
+    }
+}
